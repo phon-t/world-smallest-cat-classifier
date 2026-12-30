@@ -1,0 +1,37 @@
+  Init (9044 train): tr_loss=0.2750 va_loss=0.2761 val=89.44%
+  Full-CD sweep 1: chg= 13 tr_loss=0.2658 va_loss=0.2700 val=88.97% | TEST gen=90.72% (DW=91.57%, ImNet=89.87%, allNeg=90.23%) *BEST_VAL_LOSS* [63.4s]
+  Full-CD sweep 2: chg=  6 tr_loss=0.2636 va_loss=0.2698 val=89.20% | TEST gen=90.63% (DW=91.56%, ImNet=89.70%, allNeg=90.09%) *BEST_VAL_LOSS* [62.0s]
+  Full-CD sweep 3: chg=  3 tr_loss=0.2624 va_loss=0.2714 val=88.93% | TEST gen=90.96% (DW=91.90%, ImNet=90.03%, allNeg=90.43%) [62.5s]
+  Full-CD sweep 4: chg=  9 tr_loss=0.2614 va_loss=0.2711 val=89.15% | TEST gen=90.67% (DW=91.40%, ImNet=89.93%, allNeg=90.24%) [67.9s]
+
+=== FINAL GOLFED PYTHON CODE (244 BYTES, ZERO WARNINGS, ZERO ESCAPES!) ===
+from torch import*
+for k in tensor([c//i%3-1 for c in b"IWJdY8f*NI$68V<JSE!3J<]*GOG)gHLjmQOGSC](hWC,dlCbBMM0KXb:D@5&O/VEUL*lLjmd;-p:f7J?VkQ6$LlQ"for i in(1,3,9,27)][1:]).view(-1,3,3,3).split(3):X=max_pool2d(conv2d(X,k/3,None,1,1),2).sin()
+p=X>0
+========================================================================
+
+=== VERIFIED BY DIRECT exec() OF cat_classifier.py (ZERO WARNINGS) ===
+File size:                          244 bytes (weights: 88B, code: 156B)
+Parameters:                         351 ternary weights {-1/3, 0, +1/3}
+Cat Recall (566 unseen cats):       91.70%
+Dog Specificity (524 unseen):       91.81%
+Wildlife Specificity (524 unseen):  91.05%
+ImageNette Spec (3925 unseen):      87.69%
+Balanced Acc — Cat vs Dog:          91.75%
+Balanced Acc — Cat vs Wildlife:     91.37%
+Balanced Acc — Cat vs Dog+Wild:     91.56% (AUC=97.15%)
+Balanced Acc — Cat vs ImageNette:   89.70% (AUC=96.09%)
+Balanced Acc — General (50/50):     90.63%
+Balanced Acc — Cat vs ALL 4973 neg: 90.09% (AUC=96.31%)
+
+ImageNette per-class specificity:
+  tench          : 97.2%
+  springer_dog   : 81.5%
+  cassette       : 89.6%
+  chainsaw       : 82.9%
+  church         : 92.4%
+  french_horn    : 84.8%
+  garbage_truck  : 80.5%
+  gas_pump       : 86.6%
+  golf_ball      : 87.5%
+  parachute      : 94.1%

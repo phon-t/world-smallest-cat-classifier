@@ -1,0 +1,3 @@
+HF metadata: {"info": {"features": {"image": {"_type": "Image"}, "labels": {"names": ["cat", "dog"], "_type": "ClassLabel"}}}}
+Near-dups (L1 < 5.0/255): 0 out of 23410
+Near-dups (L1 < 10.0/255): 0

@@ -1,0 +1,11 @@
+--- Testing with FULL 12,929 training cats! ---
+[cat_vs_imagenette     ] 1x3_pool2        C= 6 sin  32 abp=0 nx=0 b=0 | W=  450 | test=78.55% (best=79.27%) [41.2s]
+[cat_vs_imagenette     ] 1x3_pool2        C= 6 sin  32 abp=1 nx=0 b=0 | W=  450 | test=77.97% (best=77.97%) [40.7s]
+[cat_vs_imagenette     ] 1x3_pool2        C= 6 tanh 32 abp=1 nx=0 b=0 | W=  450 | test=78.64% (best=78.64%) [38.7s]
+[cat_vs_imagenette     ] 1x3_pool2        C= 6 relu 32 abp=1 nx=0 b=1 | W=  450 | test=50.00% (best=50.00%) [38.0s]
+[cat_vs_imagenette     ] 3x3_pool2        C= 3 sin  32 abp=1 nx=0 b=0 | W=  351 | test=76.98% (best=76.98%) [26.4s]
+[cat_vs_imagenette     ] 3x3_pool2        C= 3 tanh 32 abp=1 nx=0 b=0 | W=  351 | test=77.49% (best=77.80%) [25.6s]
+[cat_vs_imagenette     ] 3x3_pool2        C= 4 sin  32 abp=1 nx=0 b=0 | W=  612 | test=77.70% (best=77.82%) [30.6s]
+[cat_vs_imagenette     ] 3x3_pool2        C= 6 sin  32 abp=1 nx=0 b=0 | W= 1350 | test=77.72% (best=77.82%) [44.3s]
+[cat_vs_imagenette     ] 3x3_pool2        C=12 relu 32 abp=1 nx=0 b=1 | W= 5292 | test=50.00% (best=50.00%) [58.7s]
+[cat_vs_imagenette     ] 1x3_pool2        C= 6 sin  64 abp=1 nx=0 b=0 | W=  558 | test=81.05% (best=81.05%) [157.9s]

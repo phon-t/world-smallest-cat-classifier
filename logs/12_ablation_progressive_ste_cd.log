@@ -1,0 +1,23 @@
+=== PROGRESSIVE-STE TERNARY (242 BYTES!) conv3x3 C=3 k/3 — 6 SEEDS ===
+  seed=42 (b=3 k/3) | val=83.81% | TEST gen=85.72% (DW=86.96%, ImNet=84.48%, allNeg=85.01%, AUC=91.66%) [61.8s]
+  seed= 0 (b=3 k/3) | val=82.84% | TEST gen=82.09% (DW=84.37%, ImNet=79.81%, allNeg=80.77%, AUC=90.51%) [58.9s]
+  seed= 1 (b=3 k/3) | val=85.20% | TEST gen=86.66% (DW=87.60%, ImNet=85.73%, allNeg=86.12%, AUC=92.83%) [61.0s]
+  seed= 2 (b=3 k/3) | val=84.97% | TEST gen=83.78% (DW=84.04%, ImNet=83.53%, allNeg=83.64%, AUC=91.52%) [60.6s]
+  seed= 3 (b=3 k/3) | val=81.59% | TEST gen=84.10% (DW=85.23%, ImNet=82.97%, allNeg=83.45%, AUC=92.32%) [60.8s]
+  seed= 4 (b=3 k/3) | val=87.31% | TEST gen=87.42% (DW=88.31%, ImNet=86.52%, allNeg=86.90%, AUC=94.12%) [59.5s]
+
+=== FAST EXACT DISCRETE COORDINATE DESCENT ON TOP 3 SEEDS ===
+  Rank 1 (seed=4, init val=87.31%, test=87.42%):
+    CD sweep 1: chg= 29 loss=0.3166 val=87.51% | TEST gen=87.78% (DW=88.15%, ImNet=87.40%, AUC=94.71%) [18.2s]
+    CD sweep 2: chg= 11 loss=0.3117 val=87.70% | TEST gen=88.54% (DW=89.00%, ImNet=88.07%, AUC=94.90%) [18.9s]
+    CD sweep 3: chg=  8 loss=0.3071 val=88.11% | TEST gen=89.17% (DW=89.83%, ImNet=88.51%, AUC=94.95%) [19.5s]
+    CD sweep 4: chg=  2 loss=0.3071 val=88.11% | TEST gen=89.18% (DW=89.83%, ImNet=88.53%, AUC=94.95%) [22.3s]
+    CD sweep 5: chg=  3 loss=0.3069 val=88.18% | TEST gen=89.11% (DW=89.73%, ImNet=88.50%, AUC=94.95%) [20.4s]
+    CD sweep 6: chg=  1 loss=0.3068 val=88.18% | TEST gen=89.11% (DW=89.73%, ImNet=88.50%, AUC=94.95%) [19.8s]
+  ==> POLISHED seed=4: val=88.18% | TEST gen=89.11% (DW=89.73%, ImNet=88.50%, allNeg=88.76%, AUC=94.95%)
+  Rank 2 (seed=1, init val=85.20%, test=86.66%):
+    CD sweep 1: chg= 25 loss=0.3066 val=86.85% | TEST gen=87.67% (DW=87.67%, ImNet=87.68%, AUC=94.23%) [19.0s]
+    CD sweep 2: chg= 16 loss=0.2970 val=87.70% | TEST gen=87.52% (DW=86.92%, ImNet=88.12%, AUC=94.34%) [19.0s]
+    CD sweep 3: chg=  7 loss=0.2933 val=86.96% | TEST gen=87.39% (DW=87.31%, ImNet=87.47%, AUC=94.22%) [19.3s]
+    CD sweep 4: chg=  2 loss=0.2932 val=86.96% | TEST gen=87.38% (DW=87.31%, ImNet=87.46%, AUC=94.23%) [18.4s]
+    CD sweep 5: chg=  3 loss=0.2930 val=86.41% | TEST gen=87.27% (DW=87.41%, ImNet=87.13%, AUC=94.13%) [19.1s]

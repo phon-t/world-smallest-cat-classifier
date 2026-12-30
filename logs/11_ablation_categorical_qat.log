@@ -1,0 +1,13 @@
+=== 1. TERNARY (242 BYTES!) conv3x3 C=3 k/3 — CATEGORICAL QAT (6 seeds) ===
+  seed= 0 | val=87.12% | TEST gen=88.20% (DW=88.84%, ImNet=87.57%, allNeg=87.84%) [56.5s]
+  seed= 1 | val=83.39% | TEST gen=85.15% (DW=85.88%, ImNet=84.41%, allNeg=84.72%) [54.6s]
+  seed= 2 | val=83.94% | TEST gen=86.27% (DW=86.10%, ImNet=86.43%, allNeg=86.36%) [60.7s]
+  seed= 3 | val=86.67% | TEST gen=85.65% (DW=87.44%, ImNet=83.85%, allNeg=84.61%) [62.6s]
+  seed= 4 | val=87.90% | TEST gen=88.35% (DW=89.18%, ImNet=87.53%, allNeg=87.88%) [57.4s]
+  seed= 5 | val=86.83% | TEST gen=87.01% (DW=88.29%, ImNet=85.73%, allNeg=86.27%) [58.1s]
+
+=== 2. EXACT DISCRETE COORDINATE DESCENT ON TOP 2 TERNARY SEEDS ===
+  Polishing rank 1 (seed=4, init val=87.90%):
+    CD sweep 1: changes=  7 tr_loss=0.2976 val=88.14% test=88.13% (DW=89.11%, ImNet=87.16%)
+    CD sweep 2: changes=  4 tr_loss=0.2972 val=88.14% test=88.15% (DW=89.11%, ImNet=87.19%)
+    CD sweep 3: changes=  1 tr_loss=0.2972 val=88.14% test=88.15% (DW=89.11%, ImNet=87.19%)

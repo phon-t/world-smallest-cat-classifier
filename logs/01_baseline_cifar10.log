@@ -1,0 +1,4 @@
+step 200: loss=0.5866 test_bal_acc=72.78% (t=-0.070) [9.2s]
+step 400: loss=0.5203 test_bal_acc=73.78% (t=0.090) [17.6s]
+step 600: loss=0.5766 test_bal_acc=74.61% (t=0.310) [25.6s]
+step 800: loss=0.5866 test_bal_acc=74.27% (t=0.150) [34.8s]

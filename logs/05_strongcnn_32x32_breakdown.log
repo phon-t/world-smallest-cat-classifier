@@ -1,0 +1,5 @@
+Ox+CvD_Cat vs ImageNette (32)   : bal=78.92% (cat_recall=85.8%, neg_spec=72.1%)
+   per-class spec: tench:71%, springer_dog:49%, cassette:66%, chainsaw:69%, church:76%, french_horn:65%, garbage_truck:85%, gas_pump:73%, golf_ball:75%, parachute:92%
+Ox_Cat_only vs ImageNette (32)  : bal=76.38% (cat_recall=57.4%, neg_spec=95.4%)
+   per-class spec: tench:96%, springer_dog:89%, cassette:96%, chainsaw:96%, church:96%, french_horn:94%, garbage_truck:99%, gas_pump:97%, golf_ball:92%, parachute:99%
+Ox+CvD_Cat vs Dog (32)          : bal=72.36% (cat_recall=92.4%, neg_spec=52.3%)

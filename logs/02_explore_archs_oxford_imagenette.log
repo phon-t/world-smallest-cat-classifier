@@ -1,0 +1,25 @@
+=== TASK 1: CAT vs IMAGENETTE (Real Photos: Oxford Pet Cats vs 10 ImageNet classes) ===
+[cat_vs_imagenette ] divam_1x3       C=6 sin  32x32 dup | W= 450 | test_bal=78.43% (best=78.43%) [72.2s]
+[cat_vs_imagenette ] divam_1x3       C=6 sin  32x32 inv | W= 450 | test_bal=78.14% (best=78.14%) [37.4s]
+[cat_vs_imagenette ] divam_1x3       C=3 sin  32x32 dup | W= 117 | test_bal=74.24% (best=74.24%) [11.6s]
+[cat_vs_imagenette ] nopad_1x2       C=6 sin  32x32 inv | W= 228 | test_bal=73.99% (best=73.99%) [14.2s]
+[cat_vs_imagenette ] nopad_1x2       C=3 sin  32x32 dup | W=  60 | test_bal=72.06% (best=72.06%) [9.8s]
+[cat_vs_imagenette ] stride2_3x3     C=3 sin  32x32 dup | W= 270 | test_bal=63.44% (best=63.44%) [5.8s]
+[cat_vs_imagenette ] stride2_3x3     C=3 tanh 32x32 dup | W= 270 | test_bal=63.47% (best=63.47%) [5.6s]
+[cat_vs_imagenette ] stride2_2x2     C=3 sin  32x32 dup | W= 156 | test_bal=68.60% (best=68.60%) [6.9s]
+[cat_vs_imagenette ] nopad_2x2_pool2 C=3 sin  32x32 dup | W= 120 | test_bal=76.22% (best=76.22%) [8.5s]
+[cat_vs_imagenette ] nopad_2x2_pool2 C=6 sin  32x32 inv | W= 456 | test_bal=76.96% (best=76.96%) [11.6s]
+[cat_vs_imagenette ] mean_1x3_3L     C=6 sin  32x32 inv | W= 234 | test_bal=75.80% (best=75.80%) [12.9s]
+[cat_vs_imagenette ] pool4_1x3       C=6 sin  64x64 inv | W= 234 | test_bal=77.06% (best=77.06%) [30.6s]
+
+=== TASK 2: CAT vs NOT-CAT HARD (Oxford Pet Cats vs Dogs + ImageNette) ===
+[cat_vs_notcat_hard] divam_1x3       C=6 sin  32x32 inv | W= 450 | test_bal=72.13% (best=72.13%) [15.6s]
+[cat_vs_notcat_hard] nopad_1x2       C=6 sin  32x32 inv | W= 228 | test_bal=70.25% (best=70.25%) [13.8s]
+[cat_vs_notcat_hard] stride2_3x3     C=3 sin  32x32 dup | W= 270 | test_bal=62.99% (best=62.99%) [6.0s]
+[cat_vs_notcat_hard] nopad_2x2_pool2 C=3 sin  32x32 dup | W= 120 | test_bal=70.03% (best=70.07%) [8.5s]
+[cat_vs_notcat_hard] nopad_2x2_pool2 C=6 sin  32x32 inv | W= 456 | test_bal=70.27% (best=70.40%) [12.7s]
+
+=== TASK 3: CAT vs DOG (Oxford-IIIT Pet Official Test Split) ===
+[cat_vs_dog        ] divam_1x3       C=6 sin  32x32 inv | W= 450 | test_bal=71.07% (best=71.07%) [15.3s]
+[cat_vs_dog        ] nopad_1x2       C=6 sin  32x32 inv | W= 228 | test_bal=63.00% (best=63.73%) [12.3s]
+[cat_vs_dog        ] stride2_3x3     C=3 sin  32x32 dup | W= 270 | test_bal=60.48% (best=60.48%) [6.9s]

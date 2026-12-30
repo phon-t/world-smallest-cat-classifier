@@ -1,0 +1,19 @@
+=== AFHQ: CAT vs (DOG + WILDLIFE) @ 32x32 ===
+[AFHQ_Cat_vs_DW    ] divam_1x3    C=6 sin  32 dup | W= 450 | val=93.38% test=94.03% AUC=98.72% [54.3s]
+[AFHQ_Cat_vs_DW    ] divam_1x3    C=6 sin  32 inv | W= 450 | val=93.10% test=94.19% AUC=98.33% [34.2s]
+[AFHQ_Cat_vs_DW    ] divam_1x3    C=3 sin  32 dup | W= 117 | val=87.71% test=87.58% AUC=94.87% [25.7s]
+[AFHQ_Cat_vs_DW    ] nopad_1x2    C=6 sin  32 inv | W= 228 | val=83.44% test=83.75% AUC=92.39% [30.0s]
+[AFHQ_Cat_vs_DW    ] nopad_1x2    C=3 sin  32 dup | W=  60 | val=76.38% test=75.79% AUC=83.86% [21.2s]
+[AFHQ_Cat_vs_DW    ] nopad_2x2    C=3 sin  32 dup | W= 120 | val=86.61% test=86.86% AUC=93.95% [18.8s]
+[AFHQ_Cat_vs_DW    ] conv3x3      C=3 sin  32 dup | W= 351 | val=94.59% test=95.34% AUC=98.85% [24.4s]
+[AFHQ_Cat_vs_DW    ] mean_1x3_3L  C=6 sin  32 inv | W= 234 | val=77.11% test=77.21% AUC=84.85% [28.7s]
+[AFHQ_Cat_vs_DW    ] mean_1x3_4L  C=6 sin  32 inv | W= 342 | val=91.85% test=92.92% AUC=98.09% [29.4s]
+[AFHQ_Cat_vs_DW    ] mean_2x2_3L  C=3 sin  32 dup | W=  84 | val=74.62% test=73.54% AUC=81.00% [18.1s]
+
+=== GENERAL: AFHQ CAT vs (DOG + WILDLIFE + IMAGENETTE) @ 32x32 ===
+[Cat_vs_DW+ImNet   ] divam_1x3    C=6 sin  32 dup | W= 450 | val=92.47% test=93.38% AUC=98.18% [32.5s]
+[Cat_vs_DW+ImNet   ] divam_1x3    C=6 sin  32 inv | W= 450 | val=93.33% test=93.12% AUC=98.39% [33.6s]
+[Cat_vs_DW+ImNet   ] divam_1x3    C=3 sin  32 dup | W= 117 | val=85.60% test=85.81% AUC=93.46% [26.7s]
+[Cat_vs_DW+ImNet   ] nopad_1x2    C=6 sin  32 inv | W= 228 | val=85.93% test=86.46% AUC=93.86% [28.3s]
+[Cat_vs_DW+ImNet   ] nopad_2x2    C=3 sin  32 dup | W= 120 | val=83.97% test=84.01% AUC=91.90% [19.8s]
+[Cat_vs_DW+ImNet   ] conv3x3      C=3 sin  32 dup | W= 351 | val=90.78% test=90.82% AUC=97.25% [23.1s]

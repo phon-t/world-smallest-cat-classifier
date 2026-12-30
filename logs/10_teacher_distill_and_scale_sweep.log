@@ -1,0 +1,16 @@
+Training Teacher CNN for knowledge distillation...
+  Teacher ready in 122.6s | Test bal: DW=98.80%, ImNet=99.23%
+
+=== SWEEP ON GENERAL CAT vs (DOG + WILDLIFE + IMAGENETTE) WITH DISTILLATION ===
+L=5 b=2 k/2 sin  none | W=351 ~213B | val=58.19% | TEST gen=56.47% (DW=59.07%, ImNet=53.87%, allNeg=54.97%) [34.7s]
+L=5 b=2 k/3 sin  none | W=351 ~213B | val=80.91% | TEST gen=80.65% (DW=81.63%, ImNet=79.67%, allNeg=80.08%) [36.1s]
+L=5 b=2 k/4 sin  none | W=351 ~213B | val=68.67% | TEST gen=68.05% (DW=68.97%, ImNet=67.12%, allNeg=67.51%) [36.6s]
+L=5 b=2 k/5 sin  none | W=351 ~213B | val=62.00% | TEST gen=62.84% (DW=59.78%, ImNet=65.90%, allNeg=64.61%) [35.1s]
+L=5 b=2 k/3 tanh none | W=351 ~213B | val=76.39% | TEST gen=78.25% (DW=80.29%, ImNet=76.21%, allNeg=77.07%) [33.7s]
+L=5 b=3 k/2 sin  none | W=351 ~242B | val=53.68% | TEST gen=51.01% (DW=49.51%, ImNet=52.50%, allNeg=51.87%) [35.9s]
+L=5 b=3 k/3 sin  none | W=351 ~242B | val=86.58% | TEST gen=89.35% (DW=90.81%, ImNet=87.90%, allNeg=88.51%) [37.4s]
+L=5 b=3 k/4 sin  none | W=351 ~242B | val=86.87% | TEST gen=87.69% (DW=88.30%, ImNet=87.08%, allNeg=87.34%) [38.0s]
+L=5 b=3 k/5 sin  none | W=351 ~242B | val=83.39% | TEST gen=85.69% (DW=86.05%, ImNet=85.33%, allNeg=85.48%) [40.0s]
+L=5 b=3 k/3 tanh none | W=351 ~242B | val=87.42% | TEST gen=86.49% (DW=86.63%, ImNet=86.35%, allNeg=86.41%) [38.8s]
+L=4 b=2 k/3 sin  sum  | W=270 ~205B | val=80.42% | TEST gen=79.95% (DW=81.84%, ImNet=78.06%, allNeg=78.86%) [37.8s]
+L=4 b=3 k/3 sin  sum  | W=270 ~232B | val=79.44% | TEST gen=82.24% (DW=83.07%, ImNet=81.41%, allNeg=81.76%) [37.7s]
