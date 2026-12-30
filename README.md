@@ -1,6 +1,8 @@
 # World's Smallest Cat Classifier (244 Bytes of Python, Weights Included)
 
-> **91.56% accuracy** on Cat vs. Dog + Wildlife (**97.15% AUC**) and **90.63% general accuracy** (Cat vs. Dogs + Wildlife + all 10 ImageNette object/scene classes) in **244 bytes** of pure printable-ASCII Python — **154 bytes smaller** than the 398-byte Hot Dog classifier.
+> **91.56% balanced accuracy** on Cat vs. Dog + Wildlife (**97.15% AUC**) and **90.63% general balanced accuracy** (Cat vs. Dogs + Wildlife + all 10 ImageNette object/scene classes) in **244 bytes** of pure printable-ASCII Python — **154 bytes smaller** than the 398-byte Hot Dog classifier.
+
+**▶ Live demo:** https://phon-t.github.io/world-smallest-cat-classifier/
 
 ```python
 from torch import*
